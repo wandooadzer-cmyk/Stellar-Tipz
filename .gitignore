@@ -11,8 +11,6 @@ build/
 .vite/
 
 # Environment
-.env
-.env.*
 !.env.example
 .dev/
 
@@ -25,7 +23,6 @@ terraform.tfvars
 
 # IDE / OS
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
@@ -57,3 +54,4 @@ issue.md
 pr.md
 PR_DESCRIPTION_*.md
 FIXES.md
+config.bat
